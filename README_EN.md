@@ -39,7 +39,7 @@ ZephyrTele indexes Telegram group resources locally, lets you download selected 
 
 ## Getting Started
 
-1. Download the Windows, macOS, or Linux package from [Releases](https://github.com/1716285375/ZephyrTele/releases).
+1. Download the Windows, macOS, Linux, or Android package from [Releases](https://github.com/1716285375/ZephyrTele/releases).
 2. Enter the API ID and API Hash created at [my.telegram.org/apps](https://my.telegram.org/apps) in Settings.
 3. Connect your account, sync a group, select resources, and start downloading.
 

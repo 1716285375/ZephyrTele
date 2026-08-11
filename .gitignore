@@ -17,3 +17,5 @@ downloads/
 vite.config.js
 vite.config.d.ts
 src-tauri/gen/
+*.jks
+keystore.properties

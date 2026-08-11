@@ -39,7 +39,7 @@ ZephyrTele 在本机索引 Telegram 群组资源，支持筛选后逐项或定�
 
 ## 开始使用
 
-1. 从 [Releases](https://github.com/1716285375/ZephyrTele/releases) 下载 Windows、macOS 或 Linux 安装包。
+1. 从 [Releases](https://github.com/1716285375/ZephyrTele/releases) 下载 Windows、macOS、Linux 或 Android 安装包。
 2. 在“设置”中填写从 [my.telegram.org/apps](https://my.telegram.org/apps) 获取的 API ID 与 API Hash。
 3. 连接账号、同步群组，选择需要的资源并开始下载。
 
