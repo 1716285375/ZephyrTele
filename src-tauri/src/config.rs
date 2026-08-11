@@ -156,6 +156,7 @@ fn detected_proxy_url() -> AppResult<Option<String>> {
     Ok(None)
 }
 
+#[cfg(any(target_os = "windows", test))]
 fn proxy_endpoint(value: &str) -> Option<&str> {
     if !value.contains('=') {
         return Some(value.trim());
